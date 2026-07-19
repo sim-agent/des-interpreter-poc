@@ -1,0 +1,9 @@
+arize-phoenix
+arize-phoenix-client
+opentelemetry-sdk
+opentelemetry-exporter-otlp
+pandas
+ollama
+pydantic
+matplotlib
+reportlab
